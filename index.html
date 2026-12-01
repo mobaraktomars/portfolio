@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobarak Elkerdasy — Architectural Engineer, Kuwait</title>
+<meta name="description" content="Mobarak Elkerdasy, architectural engineer in Kuwait: joinery and interior design, 3D visualization, shop drawings and project management. LEED AP BD+C.">
+<meta property="og:title" content="Mobarak Elkerdasy — Architectural Engineer, Kuwait">
+<meta property="og:description" content="Joinery and interiors, 3D visualization, shop drawings and site coordination. 2+ years in Kuwait. LEED AP BD+C.">
+<meta property="og:image" content="https://mobaraktomars.github.io/portfolio/og.jpg">
+<meta property="og:url" content="https://mobaraktomars.github.io/portfolio/">
+<link rel="canonical" href="https://mobaraktomars.github.io/portfolio/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='%23f3f1ec' text-anchor='middle'%3EME%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f1ec; --ink:#141414; --mute:#625f59; --rule:#d8d3ca; --accent:#9a6a3c;
+  --pad:clamp(18px,3.2vw,48px); --gap:clamp(12px,1.6vw,24px);
+  --font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);font-size:clamp(15px,1.05vw,17px);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1600px;margin:0 auto;padding:0 var(--pad)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap)}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.rule{border-top:1px solid var(--ink)}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:16px}
+.top .mark{font-weight:700;font-stretch:115%;letter-spacing:.02em;text-decoration:none;font-size:14px}
+.top nav{display:flex;gap:clamp(14px,2.2vw,32px);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.top nav a{text-decoration:none;color:var(--mute);padding:10px 0}
+.top nav a:hover{color:var(--ink)}
+.top nav .cta{color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:2px}
+
+/* hero */
+.hero{padding-top:clamp(28px,5vw,72px)}
+.hero h1{font-weight:800;font-stretch:125%;line-height:.86;letter-spacing:-.02em;font-size:clamp(44px,10.4vw,176px);text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 .thin{font-weight:300}
+.hero .sub{margin-top:clamp(20px,3vw,40px);padding-top:16px;align-items:start}
+.hero .pitch{grid-column:span 6}
+.hero .pitch p{font-size:clamp(18px,1.6vw,24px);line-height:1.38;max-width:36ch}
+.hero .facts{grid-column:8/span 5;display:grid;grid-template-columns:auto 1fr;gap:7px 22px;font-size:15px}
+.hero .facts dt{color:var(--mute)}
+.quick{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 20px;border:1px solid var(--ink);text-decoration:none;font-size:14px;letter-spacing:.04em;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent)}
+.strip{margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1.7fr 1.3fr;gap:var(--gap)}
+.strip button{aspect-ratio:auto;height:clamp(260px,36vw,560px)}
+
+/* credentials strip */
+.creds{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule);margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--rule)}
+.creds div{padding:20px 16px 22px 0;border-right:1px solid var(--rule)}
+.creds div:last-child{border-right:0}
+.creds div+div{padding-left:var(--gap)}
+.creds b{display:block;font-weight:700;font-stretch:110%;font-size:clamp(18px,1.6vw,24px);line-height:1.15}
+.creds span{font-size:13px;color:var(--mute)}
+
+/* section heads */
+section{padding:clamp(56px,8vw,120px) 0 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:clamp(22px,3vw,40px)}
+.head h2{font-weight:700;font-stretch:120%;font-size:clamp(26px,3.4vw,52px);letter-spacing:-.01em;text-transform:uppercase;line-height:1}
+
+/* work index */
+.index{list-style:none}
+.index .grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:22px 0 6px;border-bottom:1px solid var(--rule)}
+.index li:not(.grp){border-bottom:1px solid var(--rule)}
+.index a{display:grid;grid-template-columns:3.5rem 1.4fr 1fr 1fr 4.6rem;gap:var(--gap);align-items:baseline;padding:16px 0;text-decoration:none;transition:padding .25s,color .25s}
+.index .n{color:var(--mute);font-size:13px}
+.index .t{font-weight:600;font-stretch:112%;font-size:clamp(19px,1.9vw,28px);line-height:1.1}
+.index .m{font-size:14px;color:var(--mute)}
+.index .y{text-align:right;font-size:14px}
+.index a:hover{padding-left:12px;color:var(--accent)}
+.index a:hover .m,.index a:hover .n{color:var(--accent)}
+.peek{position:fixed;width:300px;aspect-ratio:4/3;pointer-events:none;z-index:30;opacity:0;transition:opacity .2s;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.peek img{width:100%;height:100%;object-fit:cover}
+.peek.on{opacity:1}
+
+/* projects */
+.project{padding-top:clamp(56px,7vw,104px)}
+.p-head{align-items:end;padding-bottom:18px;border-bottom:1px solid var(--ink)}
+.p-head .num{grid-column:span 2;font-weight:300;font-stretch:125%;font-size:clamp(40px,6vw,96px);line-height:.8;color:var(--accent)}
+.p-head h3{grid-column:span 7;font-weight:700;font-stretch:118%;font-size:clamp(28px,4vw,64px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+.p-head .kind{grid-column:span 3;text-align:right;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.p-body{margin-top:22px;align-items:start}
+.p-body .desc{grid-column:span 5;font-size:clamp(16px,1.25vw,19px);line-height:1.5;max-width:44ch}
+.p-body .desc p+p{margin-top:.8em}
+.p-body .meta{grid-column:7/span 6;display:grid;grid-template-columns:repeat(3,1fr);gap:14px var(--gap);font-size:14px}
+.p-body .meta div{border-top:1px solid var(--rule);padding-top:8px}
+.p-body .meta dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.gallery{margin-top:clamp(20px,2.6vw,36px);display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap)}
+:where(.gallery button,.strip button){all:unset}
+.gallery button,.strip button{cursor:zoom-in;display:block;overflow:hidden;background:#e6e2da;position:relative}
+.gallery button img,.strip button img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.gallery button:hover img,.strip button:hover img{transform:scale(1.025)}
+.gallery button:focus-visible,.strip button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.g-full{grid-column:span 12;aspect-ratio:16/8}
+.g-half{grid-column:span 6;aspect-ratio:4/3}
+.g-third{grid-column:span 4;aspect-ratio:4/3}
+.g-two{grid-column:span 8;aspect-ratio:16/10}
+.g-tall{grid-column:span 4;aspect-ratio:auto}
+.g-sheet{grid-column:span 6;aspect-ratio:16/9;background:#fff!important}
+.g-sheet img{object-fit:contain!important}
+.cap{grid-column:span 4;font-size:13px;color:var(--mute);line-height:1.45}
+.cap b{color:var(--ink);font-weight:600;display:block;margin-bottom:2px}
+.sub-h{grid-column:span 12;margin-top:clamp(14px,2vw,28px);padding-top:12px;border-top:1px solid var(--rule)}
+
+/* profile */
+.cv .intro{grid-column:span 6;font-size:clamp(17px,1.5vw,22px);line-height:1.45;max-width:40ch}
+.cv .tools{grid-column:8/span 5}
+.cv .row{display:grid;grid-template-columns:1fr 2fr 1.4fr;gap:var(--gap);padding:18px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.cv .row .when{font-size:14px;color:var(--mute)}
+.cv .row .what{font-weight:600;font-stretch:110%;font-size:clamp(17px,1.4vw,21px);line-height:1.2}
+.cv .row .what small{display:block;font-weight:400;font-stretch:100%;font-size:14px;color:var(--mute);margin-top:4px}
+.cv .row .note{font-size:14px}
+.cv h4{margin:clamp(34px,4vw,56px) 0 4px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.skills span{border:1px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px}
+
+/* contact */
+.contact{padding-bottom:clamp(56px,8vw,110px)}
+.contact .big{display:block;font-weight:700;font-stretch:112%;font-size:clamp(22px,5vw,84px);line-height:1.05;letter-spacing:-.02em;text-decoration:none;overflow-wrap:anywhere;margin:6px 0 28px}
+.contact .big:hover{color:var(--accent)}
+.contact .links{display:flex;flex-wrap:wrap;gap:12px}
+footer{border-top:1px solid var(--rule);padding:22px 0 30px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.dock{display:none}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100vh;background:rgba(12,12,12,.96);color:#fff}
+dialog.lb::backdrop{background:rgba(0,0,0,.6)}
+.lb figure{position:absolute;inset:56px 70px 64px;display:flex;align-items:center;justify-content:center}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb .lb-cap{position:absolute;left:24px;right:24px;bottom:20px;display:flex;justify-content:space-between;gap:16px;font-size:13px;color:#bbb}
+.lb button{position:absolute;z-index:2;background:none;border:0;color:#fff;cursor:pointer;font:inherit;padding:12px;text-shadow:0 1px 6px #000}
+.lb .x{top:10px;right:14px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.lb .prev,.lb .next{top:50%;transform:translateY(-50%);font-size:34px;line-height:1}
+.lb .prev{left:12px}.lb .next{right:12px}
+
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  body{padding-bottom:64px}
+  .top nav a:not(.cta){display:none}
+  .hero .pitch,.hero .facts{grid-column:span 12}
+  .quick .btn{flex:1 1 40%}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip button{height:auto;aspect-ratio:3/4}
+  .strip button:nth-child(2){grid-column:span 2;aspect-ratio:16/10;order:-1}
+  .creds{grid-template-columns:repeat(2,1fr)}
+  .creds div:nth-child(2){border-right:0}
+  .creds div:nth-child(3){padding-left:0}
+  .creds div:nth-child(n+3){border-top:1px solid var(--rule)}
+  .index a{grid-template-columns:2.2rem 1fr 4.6rem}
+  .index .m{display:none}
+  .p-head .num{grid-column:span 3}.p-head h3{grid-column:span 9}.p-head .kind{grid-column:span 12;text-align:left}
+  .p-body .desc,.p-body .meta{grid-column:span 12}
+  .p-body .meta{grid-template-columns:repeat(2,1fr)}
+  .g-half,.g-two,.g-third,.g-sheet,.g-tall{grid-column:span 12}
+  .cap{grid-column:span 12}
+  .cv .intro,.cv .tools{grid-column:span 12}
+  .cv .row{grid-template-columns:1fr}
+  .peek{display:none}
+  .lb figure{inset:56px 8px 96px}
+  .lb .prev,.lb .next{top:auto;bottom:44px;transform:none}
+  .lb .prev{left:auto;right:72px}
+  .dock{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+  .dock a{color:var(--paper);text-decoration:none;text-align:center;font-size:14px;letter-spacing:.04em;padding:17px 4px;border-right:1px solid #333}
+  .dock a:last-child{border-right:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">MOBARAK ELKERDASY</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#profile">Profile</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1><span>Mobarak</span><span class="thin">Elkerdasy</span></h1>
+    <div class="grid sub rule">
+      <div class="pitch">
+        <p>Architectural engineer with 2+ years in Kuwait. I design joinery and interiors, produce the renders clients approve and the shop drawings workshops build from, and run the job through to site.</p>
+        <div class="quick">
+          <a class="btn solid" href="https://wa.me/96566071675?text=Hi%20Mobarak%2C%20I%20saw%20your%20portfolio" rel="noopener">WhatsApp</a>
+          <a class="btn" href="tel:+96566071675">Call +965 6607 1675</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <dt>Now</dt><dd>Junior Project Manager, Design Carpentry</dd>
+        <dt>Residency</dt><dd>Kuwait · transferable</dd>
+        <dt>Licence</dt><dd>Kuwait driving licence</dd>
+        <dt>Available</dt><dd>Short notice</dd>
+        <dt>Member</dt><dd>Kuwait Society of Engineers · LEED AP BD+C</dd>
+        <dt>Email</dt><dd><a href="mailto:mobaraktomars@gmail.com">mobaraktomars@gmail.com</a></dd>
+      </dl>
+    </div>
+    <div class="strip gallery-like" data-set="Joinery &amp; Interiors">
+      <button aria-label="Open image: corner wardrobe"><img src="img/wood-4-s.webp" data-full="img/wood-4.webp" alt="Corner wardrobe in oak veneer with lit glass display cabinets" fetchpriority="high"></button>
+      <button aria-label="Open image: kitchen"><img src="img/wood-1-s.webp" data-full="img/wood-1.webp" alt="Timber kitchen with full-height cabinets, island and marble backsplash" fetchpriority="high"></button>
+      <button aria-label="Open image: home office"><img src="img/wood-3-s.webp" data-full="img/wood-3.webp" alt="Home office with timber wall panelling and built-in shelving"></button>
+    </div>
+    <div class="creds">
+      <div><b>LEED AP BD+C</b><span>GBCI, 2026</span></div>
+      <div><b>BIM Diploma</b><span>Kaitech, Kuwait · Revit, Navisworks, Dynamo</span></div>
+      <div><b>B.Sc. Architecture</b><span>MSA University, validated by University of Greenwich</span></div>
+      <div><b>IELTS 7.5</b><span>English C1 · Arabic native</span></div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="head"><h2>Selected Work</h2><span class="label">Professional · Academic</span></div>
+      <ol class="index">
+        <li class="grp">Professional — Kuwait</li>
+        <li><a href="#p01" data-peek="img/wood-1-s.webp"><span class="n">01</span><span class="t">Joinery &amp; Interiors</span><span class="m">Kitchens, wardrobes, office joinery</span><span class="m">Design · Render · Shop drawings</span><span class="y">2025–26</span></a></li>
+        <li><a href="#p02" data-peek="img/villa-1-s.webp"><span class="n">02</span><span class="t">Villa Façades</span><span class="m">Three façade studies</span><span class="m">Visualization</span><span class="y">2025</span></a></li>
+        <li class="grp">Academic — Egypt</li>
+        <li><a href="#p03" data-peek="img/eco-1-s.webp"><span class="n">03</span><span class="t">Eco-Blossom</span><span class="m">Elderly care center, 15,000 m²</span><span class="m">Cairo</span><span class="y">2023</span></a></li>
+        <li><a href="#p04" data-peek="img/siwa-1-s.webp"><span class="n">04</span><span class="t">Siwa Farm House</span><span class="m">Vernacular climate design</span><span class="m">Siwa</span><span class="y">2024</span></a></li>
+        <li><a href="#p05" data-peek="img/wd-1-s.webp"><span class="n">05</span><span class="t">Construction Details</span><span class="m">Working drawings</span><span class="m">Revit · AutoCAD</span><span class="y">2023–24</span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 01 -->
+  <article class="project" id="p01">
+    <div class="wrap">
+      <div class="grid p-head"><span class="num">01</span><h3>Joinery &amp; Interiors</h3><span class="kind">Professional · Kuwait</span></div>
+      <div class="grid p-body">
+        <div class="desc"><p>Kitchens, wardrobes and built-in office joinery in timber finishes for private homes in Kuwait. I take each piece from design and 3D visualization to the dimensioned shop drawings the workshop fabricates from.</p></div>
+        <dl class="meta">
+          <div><dt>Location</dt><dd>Kuwait</dd></div>
+          <div><dt>Year</dt><dd>2025–2026</dd></div>
+          <div><dt>Role</dt><dd>Design · Rendering · Shop drawings</dd></div>
+          <div><dt>Tools</dt><dd>3ds Max · V-Ray · AutoCAD</dd></div>
+          <div><dt>Pieces</dt><dd>Kitchens · Wardrobes · Office wall</dd></div>
+          <div><dt>Type</dt><dd>Residential joinery</dd></div>
+        </dl>
+      </div>
+      <div class="gallery" data-set="Joinery &amp; Interiors">
+        <button class="g-two" aria-label="Open image: kitchen with island"><img src="img/wood-2-s.webp" data-full="img/wood-2.webp" alt="Dark timber kitchen with tall units, island and laundry wall" loading="lazy"></button>
+        <button class="g-tall" aria-label="Open image: walk-in wardrobe"><img src="img/wood-5-s.webp" data-full="img/wood-5.webp" alt="Walk-in wardrobe in walnut with lit hanging bays" loading="lazy"></button>
+        <p class="sub-h label">Shop drawings for the wardrobes</p>
+        <button class="g-sheet" aria-label="Open image: wardrobe shop drawing sheet"><img src="img/wd-3-s.webp" data-full="img/wd-3.webp" alt="Wardrobe shop drawings: plan, elevations, internal layout and renders" loading="lazy"></button>
+        <button class="g-sheet" aria-label="Open image: second wardrobe shop drawing sheet"><img src="img/wd-4-s.webp" data-full="img/wd-4.webp" alt="Second wardrobe and bedroom joinery shop drawing sheet" loading="lazy"></button>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 -->
+  <article class="project" id="p02">
+    <div class="wrap">
+      <div class="grid p-head"><span class="num">02</span><h3>Villa Façades</h3><span class="kind">Professional · Façade studies</span></div>
+      <div class="grid p-body">
+        <div class="desc"><p>Three façade options for contemporary residential villas, comparing proportion and integrated lighting while keeping one consistent modern language.</p></div>
+        <dl class="meta">
+          <div><dt>Location</dt><dd>Kuwait</dd></div>
+          <div><dt>Year</dt><dd>2025</dd></div>
+          <div><dt>Role</dt><dd>Façade development &amp; visualization</dd></div>
+          <div><dt>Tools</dt><dd>3ds Max · V-Ray</dd></div>
+        </dl>
+      </div>
+      <div class="gallery" data-set="Villa Façades">
+        <button class="g-third" aria-label="Open image: villa type A"><img src="img/villa-2-s.webp" data-full="img/villa-2.webp" alt="Villa type A: curved balconies with linear lighting" loading="lazy"></button>
+        <button class="g-third" aria-label="Open image: villa type B"><img src="img/villa-3-s.webp" data-full="img/villa-3.webp" alt="Villa type B: balanced geometric framing" loading="lazy"></button>
+        <button class="g-third" aria-label="Open image: villa type C"><img src="img/villa-1-s.webp" data-full="img/villa-1.webp" alt="Villa type C: symmetric classic proportions with lighting" loading="lazy"></button>
+        <p class="cap"><b>Type A</b>Curved elements and layered balconies; lighting traces the horizontal flow.</p>
+        <p class="cap"><b>Type B</b>Clean, balanced façade with strong geometric framing and linear light.</p>
+        <p class="cap"><b>Type C</b>Symmetry and vertical articulation, classic proportions with contemporary detail.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 -->
+  <article class="project" id="p03">
+    <div class="wrap">
+      <div class="grid p-head"><span class="num">03</span><h3>Eco-Blossom</h3><span class="kind">Academic studio · Individual</span></div>
+      <div class="grid p-body">
+        <div class="desc"><p>An elderly care center designed to be calm, accessible and woven into nature. Buildings sit around landscaped courtyards and pedestrian paths, so daily movement becomes a reason to meet, rest and be outside.</p></div>
+        <dl class="meta">
+          <div><dt>Location</dt><dd>Cairo, Egypt</dd></div>
+          <div><dt>Year</dt><dd>2023</dd></div>
+          <div><dt>Area</dt><dd>15,000 m²</dd></div>
+          <div><dt>Tools</dt><dd>Revit · AutoCAD · Lumion · Photoshop</dd></div>
+        </dl>
+      </div>
+      <div class="gallery" data-set="Eco-Blossom">
+        <button class="g-full" aria-label="Open image: Eco-Blossom main render"><img src="img/hero-s.webp" data-full="img/hero.webp" alt="Concrete frames of the Eco-Blossom center planted with flowering trees" loading="lazy"></button>
+        <button class="g-half" aria-label="Open image: approach"><img src="img/eco-2-s.webp" data-full="img/eco-2.webp" alt="Pedestrian approach and stepped landscape" loading="lazy"></button>
+        <button class="g-half" aria-label="Open image: courtyard"><img src="img/eco-4-s.webp" data-full="img/eco-4.webp" alt="Flowering tree canopy over the central path" loading="lazy"></button>
+      </div>
+    </div>
+  </article>
+
+  <!-- 04 -->
+  <article class="project" id="p04">
+    <div class="wrap">
+      <div class="grid p-head"><span class="num">04</span><h3>Siwa Farm House</h3><span class="kind">Academic research · Individual</span></div>
+      <div class="grid p-body">
+        <div class="desc"><p>A farm house in the Siwa oasis that joins indigenous earthen construction with environmental analysis. High thermal mass, a courtyard plan and cross-ventilation keep it comfortable with very little energy.</p></div>
+        <dl class="meta">
+          <div><dt>Location</dt><dd>Siwa, Egypt</dd></div>
+          <div><dt>Year</dt><dd>2024</dd></div>
+          <div><dt>Tools</dt><dd>Revit · AutoCAD · Lumion</dd></div>
+        </dl>
+      </div>
+      <div class="gallery" data-set="Siwa Farm House">
+        <button class="g-half" aria-label="Open image: Siwa farm house"><img src="img/siwa-1-s.webp" data-full="img/siwa-1.webp" alt="Earthen farm house with timber screen and pergola" loading="lazy"></button>
+        <button class="g-sheet" aria-label="Open image: Siwa presentation sheet"><img src="img/siwa-2-s.webp" data-full="img/siwa-2.webp" alt="Plans, climate diagrams and views of the Siwa farm house" loading="lazy"></button>
+      </div>
+    </div>
+  </article>
+
+  <!-- 05 -->
+  <article class="project" id="p05">
+    <div class="wrap">
+      <div class="grid p-head"><span class="num">05</span><h3>Construction Details</h3><span class="kind">Academic · Working drawings</span></div>
+      <div class="grid p-body">
+        <div class="desc"><p>A working-drawing set from my final years: wall, ceiling and partition details, sections and a typical residential floor plan.</p></div>
+        <dl class="meta">
+          <div><dt>Year</dt><dd>2023–2024</dd></div>
+          <div><dt>Tools</dt><dd>Revit · AutoCAD</dd></div>
+        </dl>
+      </div>
+      <div class="gallery" data-set="Construction Details">
+        <button class="g-full" style="aspect-ratio:16/7;background:#fff" aria-label="Open image: construction details sheet"><img src="img/wd-1-s.webp" data-full="img/wd-1.webp" alt="Sheet of construction details, sections and a residential floor plan" loading="lazy" style="object-fit:contain"></button>
+      </div>
+    </div>
+  </article>
+
+  <section id="profile" class="cv">
+    <div class="wrap">
+      <div class="head"><h2>Profile</h2><span class="label">Experience · Education</span></div>
+      <div class="grid" style="align-items:start">
+        <p class="intro">I connect design to what gets built: client meetings, 3D, shop drawings, quotations, site measurements and fabrication follow-up. LEED AP BD+C, with a strong interest in sustainable, high-performance buildings.</p>
+        <div class="tools">
+          <span class="label">Tools</span>
+          <div class="skills"><span>Revit</span><span>AutoCAD</span><span>3ds Max</span><span>V-Ray</span><span>D5 Render</span><span>Lumion</span><span>SketchUp</span><span>Navisworks</span><span>Photoshop</span></div>
+        </div>
+      </div>
+
+      <h4>Experience</h4>
+      <div class="row"><span class="when">2026 — now</span><span class="what">Junior Project Manager<small>Design Carpentry · Kuwait</small></span><span class="note">Runs joinery jobs end to end: client meetings, design and 3D, shop drawings, quotations, site measurements and fabrication follow-up.</span></div>
+      <div class="row"><span class="when">2025 — 2026</span><span class="what">Architect, Site &amp; Office Engineer<small>Mad Design Studio · Salmiya</small></span><span class="note">Site supervision, BIM-based shop drawings, façade detailing, site instructions.</span></div>
+      <div class="row"><span class="when">2025</span><span class="what">Façade Architect<small>MD5 · Salmiya</small></span><span class="note">Façade concepts, 3D models and client review presentations.</span></div>
+      <div class="row"><span class="when">2024 — 2025</span><span class="what">Technical Architect<small>DAR MEC · Salmiya</small></span><span class="note">Revit and AutoCAD models, site visits, inspection reports, villa and commercial execution.</span></div>
+      <div class="row"><span class="when">2023</span><span class="what">Architect (training)<small>MSA University · Egypt</small></span><span class="note">Daily site inspections and progress reports.</span></div>
+
+      <h4>Education &amp; Credentials</h4>
+      <div class="row"><span class="when">2019 — 2024</span><span class="what">B.Sc. Architectural Engineering<small>MSA University, validated by University of Greenwich (UK)</small></span><span class="note">GPA 3.29 · Second Class Honours</span></div>
+      <div class="row"><span class="when">2025 — 2026</span><span class="what">Professional Diploma in BIM<small>Kaitech · Kuwait</small></span><span class="note">Revit, Navisworks, Dynamo, BIM coordination</span></div>
+      <div class="row"><span class="when">2026</span><span class="what">LEED AP BD+C<small>GBCI</small></span><span class="note">Also: Façade Design &amp; Engineering (TU Delft), Sustainable Cities (Johns Hopkins)</span></div>
+      <div class="row"><span class="when">2026</span><span class="what">Smart Infrastructure Conference, Kuwait<small>Abstract accepted</small></span><span class="note">“From Intuition to Intelligence: AI-Enhanced BIM in Early-Stage Design”</span></div>
+      <div class="row"><span class="when">Member</span><span class="what">Kuwait Society of Engineers<small>Egyptian Engineers Syndicate, registered engineer</small></span><span class="note">English C1 (IELTS 7.5) · Arabic native</span></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="head"><h2>Contact</h2><span class="label">Open to architecture, interiors &amp; joinery roles in Kuwait</span></div>
+      <a class="big" href="mailto:mobaraktomars@gmail.com">mobaraktomars<wbr>@gmail.com</a>
+      <div class="links">
+        <a class="btn solid" href="https://wa.me/96566071675?text=Hi%20Mobarak%2C%20I%20saw%20your%20portfolio" rel="noopener">WhatsApp</a>
+        <a class="btn" href="tel:+96566071675">+965 6607 1675</a>
+        <a class="btn" href="https://www.linkedin.com/in/mobarakhani" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Mobarak Elkerdasy</span><span>Architectural Engineer · Kuwait</span></div></footer>
+
+<nav class="dock" aria-label="Quick contact">
+  <a href="https://wa.me/96566071675?text=Hi%20Mobarak%2C%20I%20saw%20your%20portfolio" rel="noopener">WhatsApp</a>
+  <a href="tel:+96566071675">Call</a>
+  <a href="mailto:mobaraktomars@gmail.com">Email</a>
+</nav>
+
+<div class="peek" aria-hidden="true"><img alt=""></div>
+
+<dialog class="lb" aria-label="Image viewer">
+  <button class="x" aria-label="Close">Close ✕</button>
+  <button class="prev" aria-label="Previous image">←</button>
+  <figure><img alt=""></figure>
+  <button class="next" aria-label="Next image">→</button>
+  <div class="lb-cap"><span class="t"></span><span class="c"></span></div>
+</dialog>
+
+<script>
+// lightbox: each gallery (and the hero strip) is its own set
+const lb=document.querySelector('.lb'), lbImg=lb.querySelector('figure img'), lbT=lb.querySelector('.t'), lbC=lb.querySelector('.c');
+let set=[], i=0;
+function show(){const im=set[i];lbImg.src=im.dataset.full;lbImg.alt=im.alt;lbT.textContent=im.alt;lbC.textContent=(i+1)+' / '+set.length;}
+document.querySelectorAll('.gallery,.strip').forEach(g=>{
+  const imgs=[...g.querySelectorAll('img')];
+  imgs.forEach((im,k)=>im.parentElement.addEventListener('click',()=>{set=imgs;i=k;show();lb.showModal();}));
+});
+const step=d=>{i=(i+d+set.length)%set.length;show();};
+lb.querySelector('.prev').onclick=()=>step(-1);
+lb.querySelector('.next').onclick=()=>step(1);
+lb.querySelector('.x').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')lb.close();});
+document.addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+let x0=null;lb.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)step(dx<0?1:-1);x0=null;});
+
+// hover preview on the work index (pointer devices only)
+const peek=document.querySelector('.peek'), peekImg=peek.querySelector('img');
+if(matchMedia('(hover:hover)').matches){
+  document.querySelectorAll('.index a').forEach(a=>{
+    a.addEventListener('mouseenter',()=>{peekImg.src=a.dataset.peek;peek.classList.add('on');});
+    a.addEventListener('mouseleave',()=>peek.classList.remove('on'));
+    a.addEventListener('mousemove',e=>{peek.style.left=(e.clientX+28)+'px';peek.style.top=(e.clientY-110)+'px';});
+  });
+}
+
+// light reveal on project images only
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.gallery button').forEach(el=>{el.classList.add('rv');io.observe(el);});
+</script>
+</body>
+</html>
